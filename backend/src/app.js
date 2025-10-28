@@ -14,7 +14,7 @@ app.get("/", (req, res)=>{
     res.send("Welcome to Thekmar World");
 })
 
-app.use('/api/auth', authRoutes); // with this we make aware the server that some auth API's are exixting 
-app.use('/api/food', foodRoutes); // with this we make aware the server that some food API's are exixting 
+app.use('/api/auth', authRoutes); // with this we make aware the server that some auth API's are existing 
+app.use('/api/food', foodRoutes); // with this we make aware the server that some food API's are existing 
 
 module.exports = app;
